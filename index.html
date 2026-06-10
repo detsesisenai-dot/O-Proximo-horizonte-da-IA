@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O Próximo Horizonte da IA | Executive Report</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800;900&display=swap');
+        
+        body {
+            font-family: 'Helvetica Neue', Helvetica, 'Inter', sans-serif;
+            background-color: #f5f5f7; /* Cinza claro Apple-like */
+            color: #1d1d1f; /* Cinza escuro profundo */
+        }
+
+        .text-cyan-custom { color: #00a8cc; }
+        .bg-cyan-custom { background-color: #00a8cc; }
+        .border-cyan-custom { border-color: #00a8cc; }
+
+        /* Animações de Scroll */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+        }
+        
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .delay-100 { transition-delay: 100ms; }
+        .delay-200 { transition-delay: 200ms; }
+        .delay-300 { transition-delay: 300ms; }
+
+        /* Estilos de Card */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,168,204,0.1);
+        }
+
+        .steve-quote::before {
+            content: '"';
+            position: absolute;
+            top: -20px;
+            left: -20px;
+            font-size: 8rem;
+            color: rgba(0, 168, 204, 0.2);
+            font-family: serif;
+            line-height: 1;
+        }
+    </style>
+</head>
+<body class="antialiased overflow-x-hidden">
+
+    <!-- Header Journalistic -->
+    <nav class="w-full border-b border-gray-200 bg-white/80 backdrop-blur-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-[10px] md:text-xs font-bold tracking-[0.2em] uppercase text-gray-500">
+                Inteligência Executiva <span class="text-cyan-custom mx-2">|</span> Relatório Estratégico
+            </div>
+            <div class="text-xs font-semibold text-gray-400">
+                ED. ESPECIAL 2026
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="max-w-5xl mx-auto px-6 pt-24 pb-16 text-center reveal">
+        <h1 class="text-5xl md:text-7xl font-black tracking-tight leading-tight mb-6">
+            O Próximo <br />
+            <span class="text-cyan-custom">Horizonte da IA</span>
+        </h1>
+        <p class="text-xl md:text-2xl font-light text-gray-500 max-w-3xl mx-auto leading-relaxed mb-6">
+            Desbloqueando o <strong>"Valor Total"</strong> por meio de tecnologias agênticas. Da eficiência funcional à orquestração sistêmica.
+        </p>
+        <div class="bg-white/60 p-6 rounded-2xl max-w-4xl mx-auto text-left shadow-sm border border-gray-100">
+            <p class="text-sm md:text-base text-gray-600 leading-relaxed">
+                <span class="font-bold text-cyan-custom uppercase tracking-wider text-xs block mb-2">
+                    <i data-lucide="book-open" class="w-4 h-4 inline mr-1"></i> Nota Introdutória
+                </span>
+                A Inteligência Artificial deixou de ser apenas uma ferramenta reativa (que espera comandos manuais). Estamos entrando na era dos <strong>sistemas agênticos</strong>: IAs autônomas que compreendem contextos complexos, tomam decisões e gerenciam jornadas completas. O objetivo transcende o "fazer tarefas mais rápido" para redefinir totalmente como o valor é gerado em toda a cadeia corporativa.
+            </p>
+        </div>
+    </header>
+
+    <!-- Impact Quote (Steve Jobs Vibe) -->
+    <section class="max-w-4xl mx-auto px-6 py-16 reveal delay-100">
+        <div class="relative steve-quote bg-white p-10 md:p-16 rounded-2xl shadow-xl border-l-8 border-cyan-custom">
+            <p class="text-2xl md:text-4xl font-medium leading-tight text-gray-800 tracking-tight">
+                "Manter a adesão ao modelo de ROI tradicional tornou-se um passivo estratégico. A visão míope mascara o verdadeiro custo de oportunidade."
+            </p>
+            <div class="mt-8 flex items-center">
+                <div class="w-12 h-[2px] bg-cyan-custom mr-4"></div>
+                <span class="font-bold text-sm tracking-widest uppercase text-gray-500">A Mudança de Paradigma</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 1: Total Value Pillars -->
+    <section class="max-w-7xl mx-auto px-6 py-20">
+        <div class="text-center mb-16 reveal">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">A Estrutura de Valor Total</h2>
+            <p class="text-gray-500 max-w-2xl mx-auto">Transcenda a eficiência de nicho. Dois pilares interdependentes definem a resiliência corporativa.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8 reveal delay-200">
+            <!-- TX Pillar -->
+            <div class="glass-card p-10 rounded-3xl border-t-4 border-cyan-custom">
+                <div class="flex items-center mb-6">
+                    <div class="p-3 bg-cyan-50 rounded-xl mr-4">
+                        <i data-lucide="users" class="w-8 h-8 text-cyan-custom"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold">Experiência Total (TX)</h3>
+                </div>
+                <p class="text-gray-600 leading-relaxed mb-6">
+                    A unificação das interações de clientes, colaboradores e parceiros em um ecossistema coeso. O objetivo é eliminar a fragmentação para criar jornadas proativas e hiper-personalizadas.
+                </p>
+            </div>
+
+            <!-- TP Pillar -->
+            <div class="glass-card p-10 rounded-3xl border-t-4 border-gray-800">
+                <div class="flex items-center mb-6">
+                    <div class="p-3 bg-gray-100 rounded-xl mr-4">
+                        <i data-lucide="zap" class="w-8 h-8 text-gray-800"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold">Desempenho Total (TP)</h3>
+                </div>
+                <p class="text-gray-600 leading-relaxed mb-6">
+                    A eficácia da integração entre as operações de front, middle e back office. Este pilar assegura que a agilidade organizacional se converta em rentabilidade e crescimento sustentável.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Silos to Connected Front Office (Big Numbers) -->
+    <section class="bg-[#1d1d1f] text-white py-24">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-12 gap-12 items-center">
+                <div class="md:col-span-5 reveal">
+                    <h2 class="text-4xl md:text-5xl font-black mb-6">Desconstruindo<br><span class="text-cyan-custom">Silos</span></h2>
+                    <p class="text-gray-400 text-lg mb-6 leading-relaxed">
+                        A IA não é uma ferramenta de automação isolada, mas o <strong>tecido conectivo</strong> que unifica a inteligência de dados. A organização atua como um organismo único.
+                    </p>
+
+                    <!-- Interactive Legend/Note -->
+                    <div class="group relative bg-gray-800 p-5 rounded-xl border border-gray-700 mb-8 cursor-help transition-all hover:border-cyan-custom hover:bg-gray-800/80">
+                        <div class="flex items-center text-cyan-custom font-bold text-sm mb-2 uppercase tracking-wider">
+                            <i data-lucide="info" class="w-4 h-4 mr-2"></i> O que são Silos?
+                        </div>
+                        <p class="text-gray-400 text-sm leading-relaxed transition-all">
+                            Departamentos que operam isolados, gerando atrito e repetição de processos.
+                            <span class="block mt-2 text-white opacity-0 max-h-0 group-hover:opacity-100 group-hover:max-h-24 transition-all duration-500 overflow-hidden">
+                                Ao aplicar IA transversalmente, os dados fluem sem barreiras (Marketing ➔ Vendas ➔ Atendimento), eliminando gargalos e melhorando a <strong>Experiência Total</strong>.
+                            </span>
+                            <span class="group-hover:hidden text-gray-500 text-xs mt-2 block border-t border-gray-700 pt-2">Passe o mouse para entender o impacto estratégico...</span>
+                        </p>
+                    </div>
+
+                    <div class="text-sm text-gray-500 uppercase tracking-widest border-l-2 border-cyan-custom pl-4">
+                        Dados: KPMG Intelligent Industries 2025 (1.400 líderes)
+                    </div>
+                </div>
+
+                <div class="md:col-span-7 grid gap-6">
+                    <!-- Marketing -->
+                    <div class="bg-gray-800/50 p-6 md:p-8 rounded-2xl flex flex-col md:flex-row items-center md:items-start justify-between reveal delay-100 border border-gray-700 hover:border-cyan-custom transition-colors">
+                        <div class="mb-4 md:mb-0 md:mr-6 flex-1">
+                            <h4 class="text-xl font-bold text-white mb-2 flex items-center">
+                                <i data-lucide="target" class="w-5 h-5 mr-2 text-cyan-custom"></i> Marketing
+                            </h4>
+                            <p class="text-gray-400 text-sm">Campanhas hiper-personalizadas e segmentação preditiva (Machine Learning).</p>
+                        </div>
+                        <div class="text-center md:text-right shrink-0">
+                            <div class="text-4xl font-black text-cyan-custom">-30%</div>
+                            <div class="text-xs text-gray-400 uppercase font-bold tracking-wider mt-1">Custos Operacionais</div>
+                            <div class="text-sm text-green-400 mt-1 font-bold">+20% ROI Mídia</div>
+                        </div>
+                    </div>
+
+                    <!-- Vendas -->
+                    <div class="bg-gray-800/50 p-6 md:p-8 rounded-2xl flex flex-col md:flex-row items-center md:items-start justify-between reveal delay-200 border border-gray-700 hover:border-cyan-custom transition-colors">
+                        <div class="mb-4 md:mb-0 md:mr-6 flex-1">
+                            <h4 class="text-xl font-bold text-white mb-2 flex items-center">
+                                <i data-lucide="trending-up" class="w-5 h-5 mr-2 text-cyan-custom"></i> Vendas
+                            </h4>
+                            <p class="text-gray-400 text-sm">Scoring de leads e assistentes virtuais automatizando tarefas de CRM.</p>
+                        </div>
+                        <div class="text-center md:text-right shrink-0">
+                            <div class="text-4xl font-black text-cyan-custom">-30%</div>
+                            <div class="text-xs text-gray-400 uppercase font-bold tracking-wider mt-1">Tempo Gasto (Reps)</div>
+                            <div class="text-sm text-green-400 mt-1 font-bold">-20% CAC</div>
+                        </div>
+                    </div>
+
+                    <!-- Atendimento -->
+                    <div class="bg-gray-800/50 p-6 md:p-8 rounded-2xl flex flex-col md:flex-row items-center md:items-start justify-between reveal delay-300 border border-gray-700 hover:border-cyan-custom transition-colors">
+                        <div class="mb-4 md:mb-0 md:mr-6 flex-1">
+                            <h4 class="text-xl font-bold text-white mb-2 flex items-center">
+                                <i data-lucide="headphones" class="w-5 h-5 mr-2 text-cyan-custom"></i> Atendimento
+                            </h4>
+                            <p class="text-gray-400 text-sm">Suporte 24/7 (Chatbots) e análise de sentimento em tempo real.</p>
+                        </div>
+                        <div class="text-center md:text-right shrink-0">
+                            <div class="text-4xl font-black text-cyan-custom">-50%</div>
+                            <div class="text-xs text-gray-400 uppercase font-bold tracking-wider mt-1">Custos de Agentes</div>
+                            <div class="text-sm text-green-400 mt-1 font-bold">FCR Otimizado</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Agentic AI -->
+    <section class="max-w-7xl mx-auto px-6 py-24 relative overflow-hidden">
+        <!-- Background Decoration -->
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 bg-cyan-custom opacity-5 rounded-full blur-3xl"></div>
+
+        <div class="text-center mb-16 reveal">
+            <span class="text-cyan-custom font-bold tracking-widest uppercase text-sm mb-2 block">O Motor da Evolução</span>
+            <h2 class="text-4xl md:text-5xl font-bold mb-6">A Era da IA Agêntica</h2>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto">Sistemas que percebem, decidem e agem. De tarefas reativas para uma orquestração autônoma de jornadas completas.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all reveal delay-100 group flex flex-col h-full cursor-pointer">
+                <i data-lucide="route" class="w-10 h-10 text-gray-300 group-hover:text-cyan-custom transition-colors mb-6"></i>
+                <h3 class="text-xl font-bold mb-3">Jornada vs. Tarefa</h3>
+                <p class="text-gray-500 text-sm leading-relaxed mb-6 flex-grow">Antecipa necessidades gerenciando o ciclo de vida completo do cliente, elevando drasticamente o Customer Lifetime Value (CLTV).</p>
+                
+                <div class="bg-gray-50 p-4 rounded-xl border-l-2 border-transparent group-hover:border-cyan-custom group-hover:bg-cyan-50 transition-all">
+                    <p class="text-xs font-bold text-gray-800 group-hover:text-cyan-900 mb-1 flex items-center">
+                        <i data-lucide="lightbulb" class="w-3 h-3 mr-1"></i> Insight Estratégico
+                    </p>
+                    <p class="text-xs text-gray-500 group-hover:text-cyan-800">Muda o foco operacional de "reduzir tempo de chamada" para a visão analítica de "evitar proativamente que o problema ocorra".</p>
+                </div>
+            </div>
+            
+            <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all reveal delay-200 group border-b-4 border-cyan-custom flex flex-col h-full cursor-pointer">
+                <i data-lucide="bar-chart-3" class="w-10 h-10 text-gray-300 group-hover:text-cyan-custom transition-colors mb-6"></i>
+                <h3 class="text-xl font-bold mb-3">ROI Exponencial</h3>
+                <p class="text-gray-500 text-sm leading-relaxed mb-6 flex-grow">A tecnologia se valoriza. Aprende e se adapta continuamente, identificando novos padrões de eficiência sem intervenção humana.</p>
+                
+                <div class="bg-gray-50 p-4 rounded-xl border-l-2 border-transparent group-hover:border-cyan-custom group-hover:bg-cyan-50 transition-all">
+                    <p class="text-xs font-bold text-gray-800 group-hover:text-cyan-900 mb-1 flex items-center">
+                        <i data-lucide="lightbulb" class="w-3 h-3 mr-1"></i> Insight Estratégico
+                    </p>
+                    <p class="text-xs text-gray-500 group-hover:text-cyan-800">Software legado deprecia; a IA agêntica funciona como um ativo financeiro vivo, gerando "juros compostos" de eficiência sistêmica.</p>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all reveal delay-300 group flex flex-col h-full cursor-pointer">
+                <i data-lucide="briefcase" class="w-10 h-10 text-gray-300 group-hover:text-cyan-custom transition-colors mb-6"></i>
+                <h3 class="text-xl font-bold mb-3">Resultados de Negócio</h3>
+                <p class="text-gray-500 text-sm leading-relaxed mb-6 flex-grow">Abandono de métricas de vaidade. Foco em conversão de contratos e resolução proativa para defesa de investimentos em escala.</p>
+                
+                <div class="bg-gray-50 p-4 rounded-xl border-l-2 border-transparent group-hover:border-cyan-custom group-hover:bg-cyan-50 transition-all">
+                    <p class="text-xs font-bold text-gray-800 group-hover:text-cyan-900 mb-1 flex items-center">
+                        <i data-lucide="lightbulb" class="w-3 h-3 mr-1"></i> Insight Estratégico
+                    </p>
+                    <p class="text-xs text-gray-500 group-hover:text-cyan-800">Substitui o dashboard estático de TI por relatórios de margem líquida e economia operacional diretamente aprovados pelo conselho.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Taxonomy -->
+    <section class="bg-white border-y border-gray-200 py-24">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 reveal">
+                <div class="max-w-2xl">
+                    <h2 class="text-4xl font-bold mb-4 text-gray-900">Taxonomia de Valor</h2>
+                    <p class="text-gray-500">Framework tridimensional alinhando percepção, desempenho e sustentabilidade financeira.</p>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Experiência -->
+                <div class="p-8 bg-gray-50 rounded-2xl reveal delay-100 relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                        <i data-lucide="smile" class="w-24 h-24 text-cyan-custom"></i>
+                    </div>
+                    <div class="relative z-10">
+                        <h4 class="text-xs font-bold text-cyan-custom uppercase tracking-widest mb-2">Métricas de</h4>
+                        <h3 class="text-3xl font-black text-gray-900 mb-6">Experiência</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center text-sm font-semibold text-gray-700">
+                                <i data-lucide="check-circle" class="w-4 h-4 text-cyan-custom mr-3"></i> NPS & CES
+                            </div>
+                            <div class="flex items-center text-sm font-semibold text-gray-700">
+                                <i data-lucide="check-circle" class="w-4 h-4 text-cyan-custom mr-3"></i> Taxas de Conclusão de Jornada
+                            </div>
+                            <div class="flex items-center text-sm font-semibold text-gray-700">
+                                <i data-lucide="check-circle" class="w-4 h-4 text-cyan-custom mr-3"></i> Empoderamento de Equipe
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Desempenho -->
+                <div class="p-8 bg-gray-50 rounded-2xl reveal delay-200 relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                        <i data-lucide="activity" class="w-24 h-24 text-gray-800"></i>
+                    </div>
+                    <div class="relative z-10">
+                        <h4 class="text-xs font-bold text-gray-500 uppercase tracking-widest mb-2">Métricas de</h4>
+                        <h3 class="text-3xl font-black text-gray-900 mb-6">Desempenho</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center text-sm font-semibold text-gray-700">
+                                <i data-lucide="check-circle" class="w-4 h-4 text-gray-800 mr-3"></i> Custo de Aquisição (CAC)
+                            </div>
+                            <div class="flex items-center text-sm font-semibold text-gray-700">
+                                <i data-lucide="check-circle" class="w-4 h-4 text-gray-800 mr-3"></i> Tempo de Ciclo de Processos
+                            </div>
+                            <div class="flex items-center text-sm font-semibold text-gray-700">
+                                <i data-lucide="check-circle" class="w-4 h-4 text-gray-800 mr-3"></i> Produtividade Transversal
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Valor -->
+                <div class="p-8 bg-gray-900 text-white rounded-2xl reveal delay-300 relative overflow-hidden group shadow-2xl">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                        <i data-lucide="diamond" class="w-24 h-24 text-cyan-custom"></i>
+                    </div>
+                    <div class="relative z-10">
+                        <h4 class="text-xs font-bold text-cyan-custom uppercase tracking-widest mb-2">Métricas de</h4>
+                        <h3 class="text-3xl font-black mb-6">Valor</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center text-sm font-semibold">
+                                <i data-lucide="check-circle" class="w-4 h-4 text-cyan-custom mr-3"></i> Customer Lifetime Value (CLTV)
+                            </div>
+                            <div class="flex items-center text-sm font-semibold">
+                                <i data-lucide="check-circle" class="w-4 h-4 text-cyan-custom mr-3"></i> Taxas de Retenção
+                            </div>
+                            <div class="flex items-center text-sm font-semibold">
+                                <i data-lucide="check-circle" class="w-4 h-4 text-cyan-custom mr-3"></i> Margem Operacional
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Governance & Human Adoption -->
+    <section class="max-w-7xl mx-auto px-6 py-24 flex flex-col md:flex-row items-center gap-16 reveal">
+        <div class="md:w-1/2">
+            <h2 class="text-3xl md:text-5xl font-black leading-tight mb-6">Habilitadores de Escala</h2>
+            <p class="text-lg text-gray-600 mb-6">
+                A governança não é um freio burocrático, mas a ponte para retirar projetos do "cemitério de PoCs". É a confiança na segurança e ética.
+            </p>
+            <div class="bg-cyan-50 border-l-4 border-cyan-custom p-6 rounded-r-lg">
+                <p class="text-cyan-900 font-medium">
+                    "O maior risco ao ROI não é técnico, mas de adoção. O sucesso é a soma de tecnologia agêntica, governança e <strong>engajamento humano profundo</strong>."
+                </p>
+            </div>
+        </div>
+        <div class="md:w-1/2 relative">
+            <div class="aspect-square bg-gray-200 rounded-full flex items-center justify-center relative overflow-hidden shadow-2xl">
+               <!-- Abstract representation of human + AI -->
+               <div class="absolute inset-0 bg-gradient-to-tr from-gray-900 to-gray-700"></div>
+               <div class="absolute w-64 h-64 border border-cyan-custom/30 rounded-full animate-ping"></div>
+               <div class="absolute w-48 h-48 border border-cyan-custom/50 rounded-full"></div>
+               <i data-lucide="fingerprint" class="w-32 h-32 text-cyan-custom relative z-10"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Cycle of Reinvestment -->
+    <section class="bg-[#1d1d1f] py-24 text-white">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-3xl md:text-5xl font-black mb-4">Ciclo de Reinvestimento Estratégico</h2>
+                <p class="text-gray-400">Cinco etapas cíclicas para criar um fosso competitivo (moat) sustentável.</p>
+            </div>
+
+            <div class="relative border-l-2 border-gray-700 ml-4 md:ml-0 md:border-l-0 md:flex justify-between items-start space-y-12 md:space-y-0">
+                <!-- Line for desktop -->
+                <div class="hidden md:block absolute top-6 left-10 right-10 h-0.5 bg-gray-700 z-0"></div>
+
+                <!-- Steps -->
+                <div class="relative pl-8 md:pl-0 w-full md:w-1/5 md:text-center reveal delay-100 z-10 group">
+                    <div class="absolute left-[-9px] md:left-1/2 md:-ml-4 top-0 w-5 h-5 rounded-full bg-gray-800 border-2 border-cyan-custom group-hover:bg-cyan-custom transition-colors"></div>
+                    <div class="text-cyan-custom font-black text-2xl mt-[-6px] md:mt-10 mb-2">01</div>
+                    <h4 class="font-bold mb-2">Automação</h4>
+                    <p class="text-xs text-gray-400">Produtividade e suporte à decisão inicial.</p>
+                </div>
+
+                <div class="relative pl-8 md:pl-0 w-full md:w-1/5 md:text-center reveal delay-100 z-10 group">
+                    <div class="absolute left-[-9px] md:left-1/2 md:-ml-4 top-0 w-5 h-5 rounded-full bg-gray-800 border-2 border-cyan-custom group-hover:bg-cyan-custom transition-colors"></div>
+                    <div class="text-cyan-custom font-black text-2xl mt-[-6px] md:mt-10 mb-2">02</div>
+                    <h4 class="font-bold mb-2">Experiência</h4>
+                    <p class="text-xs text-gray-400">Jornadas fluidas para clientes e colaboradores.</p>
+                </div>
+
+                <div class="relative pl-8 md:pl-0 w-full md:w-1/5 md:text-center reveal delay-200 z-10 group">
+                    <div class="absolute left-[-9px] md:left-1/2 md:-ml-4 top-0 w-5 h-5 rounded-full bg-gray-800 border-2 border-cyan-custom group-hover:bg-cyan-custom transition-colors"></div>
+                    <div class="text-cyan-custom font-black text-2xl mt-[-6px] md:mt-10 mb-2">03</div>
+                    <h4 class="font-bold mb-2">Lealdade</h4>
+                    <p class="text-xs text-gray-400">Aumento da retenção e força da marca.</p>
+                </div>
+
+                <div class="relative pl-8 md:pl-0 w-full md:w-1/5 md:text-center reveal delay-200 z-10 group">
+                    <div class="absolute left-[-9px] md:left-1/2 md:-ml-4 top-0 w-5 h-5 rounded-full bg-gray-800 border-2 border-cyan-custom group-hover:bg-cyan-custom transition-colors"></div>
+                    <div class="text-cyan-custom font-black text-2xl mt-[-6px] md:mt-10 mb-2">04</div>
+                    <h4 class="font-bold mb-2">Crescimento</h4>
+                    <p class="text-xs text-gray-400">Expansão CLTV e redução do custo x receita.</p>
+                </div>
+
+                <div class="relative pl-8 md:pl-0 w-full md:w-1/5 md:text-center reveal delay-300 z-10 group">
+                    <div class="absolute left-[-9px] md:left-1/2 md:-ml-4 top-0 w-5 h-5 rounded-full bg-cyan-custom shadow-[0_0_15px_rgba(0,168,204,0.6)]"></div>
+                    <div class="text-cyan-custom font-black text-2xl mt-[-6px] md:mt-10 mb-2">05</div>
+                    <h4 class="font-bold mb-2 text-white">Reinvestimento</h4>
+                    <p class="text-xs text-gray-400">Inovação agêntica gerando um fosso competitivo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Sources -->
+    <footer class="bg-gray-200 py-12">
+        <div class="max-w-7xl mx-auto px-6 text-sm text-gray-500 flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-6 md:mb-0 max-w-2xl">
+                <h5 class="font-bold text-gray-700 uppercase tracking-widest mb-2 text-xs">Fontes & Referências</h5>
+                <ul class="list-disc pl-5 space-y-1">
+                    <li>KPMG Intelligent Industries 2025 (Pesquisa com 1.400 líderes globais).</li>
+                    <li>Estrutura de Valor Total (Experiência Total & Desempenho Total).</li>
+                    <li>Insight Executivo: A transição de sistemas reativos para Tecnologias Agênticas.</li>
+                </ul>
+            </div>
+            <div class="text-right">
+                <p class="font-bold text-gray-800">Desenvolvido para Ambientes Executivos</p>
+                <p class="text-xs mt-1">Design Responsivo & Insight-Driven</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts for Interactivity -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Scroll Reveal Logic
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 100;
+
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+
+        window.addEventListener("scroll", reveal);
+        // Trigger once on load
+        reveal();
+    </script>
+</body>
+</html>
